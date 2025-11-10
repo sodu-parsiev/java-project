@@ -1,0 +1,78 @@
+app:
+  internalBufferSize: 2048
+  sessionPoolThreadCount: 8
+  sessionTtlSec: 180
+  sendTopic: 'incomingQueue'
+  receiveTopic: 'outgoingQueue'
+
+  db:
+    maximum-pool-size: 100
+    minimum-idle: 10
+    idle-timeout: 6000
+    max-lifetime: 6000
+    connection-timeout: 5000
+    leak-detection-threshold: 5000
+  pauseTimeout: 600
+
+server:
+  port: 8092
+
+spring:
+  application:
+    name: ota-backend
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    virtual-host: /
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/octomobi_db?allowPublicKeyRetrieval=true&rewriteBatchedStatements=true&useSSL=false
+    username: octofrontuser
+    password: octofrontuser
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: ${app.db.maximum-pool-size}
+      minimum-idle: ${app.db.minimum-idle}
+      idle-timeout: ${app.db.idle-timeout}
+      max-lifetime: ${app.db.max-lifetime}
+      connection-timeout: ${app.db.connection-timeout}
+      leak-detection-threshold: ${app.db.leak-detection-threshold}
+      connection-test-query: SELECT 1
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        jdbc:
+          batch_size: 20000
+        order_inserts: true
+        order_updates: true
+        batch_versioned_data: true
+        proc:
+          param_null_passing: true
+    open-in-view: false
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      password: redis
+      database: 0
+      timeout: 60000
+      key: "CAMPAIGN-STATS"
+      lettuce:
+        pool:
+          max-active: 20
+          max-idle: 8
+          min-idle: 0
+          max-wait: 1000ms
+logging:
+  file:
+    path: ./logs/
+  level:
+    org.flywaydb: DEBUG # logging flyway
+    root: INFO
+    com.zaxxer.hikari: DEBUG
+    org.springframework.jdbc.core: DEBUG  # logging SQL-queries from JDBC
+    org.hibernate.SQL: DEBUG  # logging SQL-queries from Hibernate
+    org.hibernate.type.descriptor.sql: TRACE  # logging queries params

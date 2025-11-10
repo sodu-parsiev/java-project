@@ -1,0 +1,647 @@
+2025-06-30T23:13:34.489+05:00  INFO 224585 --- [ota-backend] [main] c.o.backend.OtaBackendApplication        : Starting OtaBackendApplication using Java 17.0.13 with PID 224585 (/home/knightbrd/javacard/projects/ota-backend/target/classes started by knightbrd in /home/knightbrd/javacard/projects/ota-backend)
+2025-06-30T23:13:34.505+05:00  INFO 224585 --- [ota-backend] [main] c.o.backend.OtaBackendApplication        : No active profile set, falling back to 1 default profile: "default"
+2025-06-30T23:13:35.817+05:00  INFO 224585 --- [ota-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-06-30T23:13:35.820+05:00  INFO 224585 --- [ota-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-06-30T23:13:35.872+05:00  INFO 224585 --- [ota-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 34 ms. Found 0 JPA repository interfaces.
+2025-06-30T23:13:35.904+05:00  INFO 224585 --- [ota-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-06-30T23:13:35.906+05:00  INFO 224585 --- [ota-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-06-30T23:13:35.935+05:00  INFO 224585 --- [ota-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2025-06-30T23:13:37.094+05:00  INFO 224585 --- [ota-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8092 (http)
+2025-06-30T23:13:37.115+05:00  INFO 224585 --- [ota-backend] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-06-30T23:13:37.115+05:00  INFO 224585 --- [ota-backend] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2025-06-30T23:13:37.222+05:00  INFO 224585 --- [ota-backend] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-06-30T23:13:37.223+05:00  INFO 224585 --- [ota-backend] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2619 ms
+2025-06-30T23:13:37.371+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : Driver class com.mysql.cj.jdbc.Driver found in Thread context class loader jdk.internal.loader.ClassLoaders$AppClassLoader@1dbd16a6
+2025-06-30T23:13:37.504+05:00  WARN 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : HikariPool-1 - maxLifetime is less than 30000ms, setting to default 1800000ms.
+2025-06-30T23:13:37.504+05:00  WARN 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : HikariPool-1 - idleTimeout is less than 10000ms, setting to default 600000ms.
+2025-06-30T23:13:37.505+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : HikariPool-1 - configuration:
+2025-06-30T23:13:37.514+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : allowPoolSuspension.............false
+2025-06-30T23:13:37.515+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : autoCommit......................true
+2025-06-30T23:13:37.515+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : catalog.........................none
+2025-06-30T23:13:37.515+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : connectionInitSql...............none
+2025-06-30T23:13:37.516+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : connectionTestQuery............."SELECT 1"
+2025-06-30T23:13:37.517+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : connectionTimeout...............5000
+2025-06-30T23:13:37.517+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : dataSource......................none
+2025-06-30T23:13:37.517+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : dataSourceClassName.............none
+2025-06-30T23:13:37.518+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : dataSourceJNDI..................none
+2025-06-30T23:13:37.519+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : dataSourceProperties............{password=<masked>}
+2025-06-30T23:13:37.520+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : driverClassName................."com.mysql.cj.jdbc.Driver"
+2025-06-30T23:13:37.521+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : exceptionOverrideClassName......none
+2025-06-30T23:13:37.521+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : healthCheckProperties...........{}
+2025-06-30T23:13:37.522+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : healthCheckRegistry.............none
+2025-06-30T23:13:37.522+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : idleTimeout.....................600000
+2025-06-30T23:13:37.523+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : initializationFailTimeout.......1
+2025-06-30T23:13:37.523+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : isolateInternalQueries..........false
+2025-06-30T23:13:37.524+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : jdbcUrl.........................jdbc:mysql://localhost:3306/octomobi_db?allowPublicKeyRetrieval=true&rewriteBatchedStatements=true&useSSL=false
+2025-06-30T23:13:37.524+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : keepaliveTime...................0
+2025-06-30T23:13:37.525+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : leakDetectionThreshold..........5000
+2025-06-30T23:13:37.525+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : maxLifetime.....................1800000
+2025-06-30T23:13:37.525+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : maximumPoolSize.................100
+2025-06-30T23:13:37.526+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : metricRegistry..................none
+2025-06-30T23:13:37.526+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : metricsTrackerFactory...........none
+2025-06-30T23:13:37.526+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : minimumIdle.....................10
+2025-06-30T23:13:37.526+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : password........................<masked>
+2025-06-30T23:13:37.527+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : poolName........................"HikariPool-1"
+2025-06-30T23:13:37.528+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : readOnly........................false
+2025-06-30T23:13:37.529+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : registerMbeans..................false
+2025-06-30T23:13:37.531+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : scheduledExecutor...............none
+2025-06-30T23:13:37.532+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : schema..........................none
+2025-06-30T23:13:37.532+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : threadFactory...................internal
+2025-06-30T23:13:37.532+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : transactionIsolation............default
+2025-06-30T23:13:37.532+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : username........................"octofrontuser"
+2025-06-30T23:13:37.532+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : validationTimeout...............5000
+2025-06-30T23:13:37.532+05:00  INFO 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-06-30T23:13:37.706+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to create/setup connection: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-06-30T23:13:37.707+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Cannot acquire connection from data source
+
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111) ~[HikariCP-5.1.0.jar:na]
+	at org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:160) ~[spring-jdbc-6.1.17.jar:6.1.17]
+	at org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:118) ~[spring-jdbc-6.1.17.jar:6.1.17]
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:81) ~[spring-jdbc-6.1.17.jar:6.1.17]
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:342) ~[spring-jdbc-6.1.17.jar:6.1.17]
+	at org.springframework.boot.jdbc.EmbeddedDatabaseConnection.isEmbedded(EmbeddedDatabaseConnection.java:168) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateDefaultDdlAutoProvider.getDefaultDdlAuto(HibernateDefaultDdlAutoProvider.java:42) ~[spring-boot-autoconfigure-3.3.9.jar:3.3.9]
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaConfiguration.lambda$getVendorProperties$1(HibernateJpaConfiguration.java:142) ~[spring-boot-autoconfigure-3.3.9.jar:3.3.9]
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateSettings.getDdlAuto(HibernateSettings.java:41) ~[spring-boot-autoconfigure-3.3.9.jar:3.3.9]
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateProperties.determineDdlAuto(HibernateProperties.java:120) ~[spring-boot-autoconfigure-3.3.9.jar:3.3.9]
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateProperties.getAdditionalProperties(HibernateProperties.java:89) ~[spring-boot-autoconfigure-3.3.9.jar:3.3.9]
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateProperties.determineHibernateProperties(HibernateProperties.java:82) ~[spring-boot-autoconfigure-3.3.9.jar:3.3.9]
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaConfiguration.getVendorProperties(HibernateJpaConfiguration.java:143) ~[spring-boot-autoconfigure-3.3.9.jar:3.3.9]
+	at org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration.entityManagerFactory(JpaBaseConfiguration.java:134) ~[spring-boot-autoconfigure-3.3.9.jar:3.3.9]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:146) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:644) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:636) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1355) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1185) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954) ~[spring-context-6.1.17.jar:6.1.17]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625) ~[spring-context-6.1.17.jar:6.1.17]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352) ~[spring-boot-3.3.9.jar:3.3.9]
+	at com.octomobi.backend.OtaBackendApplication.main(OtaBackendApplication.java:14) ~[classes/:na]
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	... 47 common frames omitted
+Caused by: java.net.ConnectException: Connection refused
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:633) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	... 50 common frames omitted
+
+2025-06-30T23:13:38.757+05:00  INFO 224585 --- [ota-backend] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-06-30T23:13:38.846+05:00  INFO 224585 --- [ota-backend] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2025-06-30T23:13:38.896+05:00  INFO 224585 --- [ota-backend] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-06-30T23:13:39.411+05:00  INFO 224585 --- [ota-backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-06-30T23:13:39.450+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : HikariPool-1 - configuration:
+2025-06-30T23:13:39.453+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : allowPoolSuspension.............false
+2025-06-30T23:13:39.454+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : autoCommit......................true
+2025-06-30T23:13:39.455+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : catalog.........................none
+2025-06-30T23:13:39.455+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : connectionInitSql...............none
+2025-06-30T23:13:39.456+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : connectionTestQuery............."SELECT 1"
+2025-06-30T23:13:39.457+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : connectionTimeout...............5000
+2025-06-30T23:13:39.457+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : dataSource......................none
+2025-06-30T23:13:39.458+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : dataSourceClassName.............none
+2025-06-30T23:13:39.459+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : dataSourceJNDI..................none
+2025-06-30T23:13:39.459+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : dataSourceProperties............{password=<masked>}
+2025-06-30T23:13:39.460+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : driverClassName................."com.mysql.cj.jdbc.Driver"
+2025-06-30T23:13:39.461+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : exceptionOverrideClassName......none
+2025-06-30T23:13:39.462+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : healthCheckProperties...........{}
+2025-06-30T23:13:39.463+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : healthCheckRegistry.............none
+2025-06-30T23:13:39.464+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : idleTimeout.....................600000
+2025-06-30T23:13:39.465+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : initializationFailTimeout.......1
+2025-06-30T23:13:39.465+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : isolateInternalQueries..........false
+2025-06-30T23:13:39.466+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : jdbcUrl.........................jdbc:mysql://localhost:3306/octomobi_db?allowPublicKeyRetrieval=true&rewriteBatchedStatements=true&useSSL=false
+2025-06-30T23:13:39.466+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : keepaliveTime...................0
+2025-06-30T23:13:39.466+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : leakDetectionThreshold..........5000
+2025-06-30T23:13:39.467+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : maxLifetime.....................1800000
+2025-06-30T23:13:39.467+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : maximumPoolSize.................100
+2025-06-30T23:13:39.467+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : metricRegistry..................none
+2025-06-30T23:13:39.468+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : metricsTrackerFactory...........none
+2025-06-30T23:13:39.468+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : minimumIdle.....................10
+2025-06-30T23:13:39.468+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : password........................<masked>
+2025-06-30T23:13:39.468+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : poolName........................"HikariPool-1"
+2025-06-30T23:13:39.469+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : readOnly........................false
+2025-06-30T23:13:39.469+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : registerMbeans..................false
+2025-06-30T23:13:39.470+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : scheduledExecutor...............none
+2025-06-30T23:13:39.470+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : schema..........................none
+2025-06-30T23:13:39.470+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : threadFactory...................internal
+2025-06-30T23:13:39.470+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : transactionIsolation............default
+2025-06-30T23:13:39.471+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : username........................"octofrontuser"
+2025-06-30T23:13:39.472+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariConfig           : validationTimeout...............5000
+2025-06-30T23:13:39.472+05:00  INFO 224585 --- [ota-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-06-30T23:13:39.477+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to create/setup connection: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-06-30T23:13:39.477+05:00 DEBUG 224585 --- [ota-backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Cannot acquire connection from data source
+
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111) ~[HikariCP-5.1.0.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:439) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:292) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:124) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:78) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:221) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:189) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1431) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1502) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1853) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1802) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954) ~[spring-context-6.1.17.jar:6.1.17]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625) ~[spring-context-6.1.17.jar:6.1.17]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352) ~[spring-boot-3.3.9.jar:3.3.9]
+	at com.octomobi.backend.OtaBackendApplication.main(OtaBackendApplication.java:14) ~[classes/:na]
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	... 48 common frames omitted
+Caused by: java.net.ConnectException: Connection refused
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:633) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	... 51 common frames omitted
+
+2025-06-30T23:13:40.481+05:00  WARN 224585 --- [ota-backend] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 08S01
+2025-06-30T23:13:40.481+05:00 ERROR 224585 --- [ota-backend] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-06-30T23:13:40.483+05:00  WARN 224585 --- [ota-backend] [main] o.h.e.j.e.i.JdbcEnvironmentInitiator     : HHH000342: Could not obtain connection to query metadata
+
+org.hibernate.exception.JDBCConnectionException: unable to obtain isolated JDBC connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:100) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:116) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:292) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:124) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:78) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:221) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:189) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1431) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1502) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1853) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1802) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954) ~[spring-context-6.1.17.jar:6.1.17]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625) ~[spring-context-6.1.17.jar:6.1.17]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352) ~[spring-boot-3.3.9.jar:3.3.9]
+	at com.octomobi.backend.OtaBackendApplication.main(OtaBackendApplication.java:14) ~[classes/:na]
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111) ~[HikariCP-5.1.0.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:439) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	... 35 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	... 48 common frames omitted
+Caused by: java.net.ConnectException: Connection refused
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:633) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62) ~[mysql-connector-j-8.3.0.jar:8.3.0]
+	... 51 common frames omitted
+
+2025-06-30T23:13:40.487+05:00 ERROR 224585 --- [ota-backend] [main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+2025-06-30T23:13:40.488+05:00  WARN 224585 --- [ota-backend] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+2025-06-30T23:13:40.493+05:00  INFO 224585 --- [ota-backend] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-06-30T23:13:40.519+05:00  INFO 224585 --- [ota-backend] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-06-30T23:13:40.547+05:00 ERROR 224585 --- [ota-backend] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1806) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954) ~[spring-context-6.1.17.jar:6.1.17]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625) ~[spring-context-6.1.17.jar:6.1.17]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363) ~[spring-boot-3.3.9.jar:3.3.9]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352) ~[spring-boot-3.3.9.jar:3.3.9]
+	at com.octomobi.backend.OtaBackendApplication.main(OtaBackendApplication.java:14) ~[classes/:na]
+Caused by: org.hibernate.service.spi.ServiceException: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:276) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:221) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:189) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1431) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1502) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1853) ~[spring-beans-6.1.17.jar:6.1.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1802) ~[spring-beans-6.1.17.jar:6.1.17]
+	... 15 common frames omitted
+Caused by: org.hibernate.HibernateException: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.determineDialect(DialectFactoryImpl.java:191) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.buildDialect(DialectFactoryImpl.java:87) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentWithDefaults(JdbcEnvironmentInitiator.java:153) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:364) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:124) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:78) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263) ~[hibernate-core-6.5.3.Final.jar:6.5.3.Final]
+	... 30 common frames omitted
+
+2025-06-30T23:14:32.262+05:00  INFO 224830 --- [ota-backend] [main] c.o.b.service.session.CampaignMainTest   : Starting CampaignMainTest using Java 17.0.13 with PID 224830 (started by knightbrd in /home/knightbrd/javacard/projects/ota-backend)
+2025-06-30T23:14:32.267+05:00  INFO 224830 --- [ota-backend] [main] c.o.b.service.session.CampaignMainTest   : The following 1 profile is active: "test"
+2025-06-30T23:14:33.272+05:00  INFO 224830 --- [ota-backend] [main] c.o.b.service.session.CampaignMainTest   : Started CampaignMainTest in 1.623 seconds (process running for 3.064)
+2025-06-30T23:14:34.320+05:00  INFO 224830 --- [ota-backend] [main] c.o.b.service.session.impl.CampaignImpl  : start session id = 0
+2025-06-30T23:14:35.018+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.s.session.task.impl.StartTask      : start session 8801617438453
+2025-06-30T23:14:35.019+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : plolong to 5
+2025-06-30T23:14:35.130+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c00000016101
+2025-06-30T23:14:35.233+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c10000016101
+2025-06-30T23:14:35.336+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c20000016101
+2025-06-30T23:14:35.441+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c30000016101
+2025-06-30T23:14:35.543+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c40000016101
+2025-06-30T23:14:35.645+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c50000016101
+2025-06-30T23:14:35.747+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c60000016101
+2025-06-30T23:14:35.850+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c70000016101
+2025-06-30T23:14:35.951+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c80000016101
+2025-06-30T23:14:36.054+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c90000016101
+2025-06-30T23:14:36.156+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003ca0000016101
+2025-06-30T23:14:36.260+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003cb0000016101
+2025-06-30T23:14:36.363+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003cc0000016101
+2025-06-30T23:14:36.465+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003cd0000016101
+2025-06-30T23:14:36.569+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003ce0000016101
+2025-06-30T23:14:36.671+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003cf0000016101
+2025-06-30T23:14:36.774+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d00000016101
+2025-06-30T23:14:36.877+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d10000016101
+2025-06-30T23:14:36.980+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d20000016101
+2025-06-30T23:14:37.081+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d30000016101
+2025-06-30T23:14:37.184+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d40000016101
+2025-06-30T23:14:37.287+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d50000016101
+2025-06-30T23:14:37.389+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d60000016101
+2025-06-30T23:14:37.491+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d70000016101
+2025-06-30T23:14:37.593+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d80000016101
+2025-06-30T23:14:37.594+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : finish session 0 8801617438453 FINISHED_OK
+2025-06-30T23:14:37.668+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.s.session.task.impl.StartTask      : start session 8801617438453
+2025-06-30T23:14:37.668+05:00  INFO 224830 --- [ota-backend] [main] c.o.b.service.session.impl.CampaignImpl  : start session id = 1
+2025-06-30T23:14:37.669+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : plolong to 5
+2025-06-30T23:14:37.770+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c00000016101
+2025-06-30T23:14:37.873+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c10000016101
+2025-06-30T23:14:37.974+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c20000016101
+2025-06-30T23:14:38.075+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c30000016101
+2025-06-30T23:14:38.176+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c40000016101
+2025-06-30T23:14:38.278+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c50000016101
+2025-06-30T23:14:38.379+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c60000016101
+2025-06-30T23:14:38.480+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c70000016101
+2025-06-30T23:14:38.581+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c80000016101
+2025-06-30T23:14:38.683+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c90000016101
+2025-06-30T23:14:38.784+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003ca0000016101
+2025-06-30T23:14:38.887+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003cb0000016101
+2025-06-30T23:14:38.988+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003cc0000016101
+2025-06-30T23:14:39.090+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003cd0000016101
+2025-06-30T23:14:39.192+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003ce0000016101
+2025-06-30T23:14:39.294+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003cf0000016101
+2025-06-30T23:14:39.396+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d00000016101
+2025-06-30T23:14:39.497+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d10000016101
+2025-06-30T23:14:39.599+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d20000016101
+2025-06-30T23:14:39.701+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d30000016101
+2025-06-30T23:14:39.803+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d40000016101
+2025-06-30T23:14:39.904+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d50000016101
+2025-06-30T23:14:40.007+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d60000016101
+2025-06-30T23:14:40.020+05:00  WARN 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : session not found for sessionId = 0
+2025-06-30T23:14:40.110+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d70000016101
+2025-06-30T23:14:40.212+05:00  INFO 224830 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d80000016101
+2025-06-30T23:14:40.213+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : finish session 1 8801617438453 FINISHED_OK
+2025-06-30T23:14:40.294+05:00  INFO 224830 --- [ota-backend] [main] c.o.b.service.session.impl.CampaignImpl  : start session id = 2
+2025-06-30T23:14:40.295+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.s.session.task.impl.StartTask      : start session 8801617438453
+2025-06-30T23:14:40.297+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : plolong to 5
+2025-06-30T23:14:40.298+05:00 ERROR 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : task error
+
+java.lang.IllegalArgumentException: CC not supported
+	at com.octomobi.backend.service.crypt.OtaUtils.formatError(OtaUtils.java:38) ~[classes/:na]
+	at com.octomobi.backend.service.crypt.OtaUtils.putSCP(OtaUtils.java:283) ~[classes/:na]
+	at com.octomobi.backend.service.crypt.SmsEncoderDecoder.cmdToSms(SmsEncoderDecoder.java:34) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.sendCommand(SessionTask.java:82) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.impl.StartTask.run(StartTask.java:28) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.runTask(SessionTask.java:104) ~[classes/:na]
+	at com.octomobi.backend.service.session.impl.SessionThreadPoolImpl.lambda$submit$1(SessionThreadPoolImpl.java:43) ~[classes/:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-06-30T23:14:40.311+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : finish session 2 8801617438453 FINISHED_ERR_UNKNOWN
+2025-06-30T23:14:40.412+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.s.session.task.impl.StartTask      : start session 8801617438453
+2025-06-30T23:14:40.412+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : plolong to 5
+2025-06-30T23:14:40.412+05:00  INFO 224830 --- [ota-backend] [main] c.o.b.service.session.impl.CampaignImpl  : start session id = 3
+2025-06-30T23:14:40.413+05:00 ERROR 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : task error
+
+java.lang.IllegalArgumentException: wrong request
+	at com.octomobi.backend.service.session.TestLoopBackSender.send(TestLoopBackSender.java:48) ~[test-classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.lambda$sendCommand$0(SessionTask.java:87) ~[classes/:na]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at com.octomobi.backend.service.session.task.SessionTask.sendCommand(SessionTask.java:87) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.impl.StartTask.run(StartTask.java:28) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.runTask(SessionTask.java:104) ~[classes/:na]
+	at com.octomobi.backend.service.session.impl.SessionThreadPoolImpl.lambda$submit$1(SessionThreadPoolImpl.java:43) ~[classes/:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-06-30T23:14:40.415+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : finish session 3 8801617438453 FINISHED_ERR_UNKNOWN
+2025-06-30T23:14:40.422+05:00  INFO 224830 --- [ota-backend] [main] c.o.b.service.session.impl.CampaignImpl  : start session id = 4
+2025-06-30T23:14:40.422+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.s.session.task.impl.StartTask      : start session 8801617438453
+2025-06-30T23:14:40.422+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : plolong to 5
+2025-06-30T23:14:40.423+05:00 ERROR 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : task error
+
+java.lang.IllegalArgumentException: wrong request
+	at com.octomobi.backend.service.session.TestLoopBackSender.send(TestLoopBackSender.java:48) ~[test-classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.lambda$sendCommand$0(SessionTask.java:87) ~[classes/:na]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at com.octomobi.backend.service.session.task.SessionTask.sendCommand(SessionTask.java:87) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.impl.StartTask.run(StartTask.java:28) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.runTask(SessionTask.java:104) ~[classes/:na]
+	at com.octomobi.backend.service.session.impl.SessionThreadPoolImpl.lambda$submit$1(SessionThreadPoolImpl.java:43) ~[classes/:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-06-30T23:14:40.424+05:00  INFO 224830 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : finish session 4 8801617438453 FINISHED_ERR_UNKNOWN
+2025-06-30T23:15:06.093+05:00  INFO 224980 --- [ota-backend] [main] c.o.b.service.session.CampaignMainTest   : Starting CampaignMainTest using Java 17.0.13 with PID 224980 (started by knightbrd in /home/knightbrd/javacard/projects/ota-backend)
+2025-06-30T23:15:06.098+05:00  INFO 224980 --- [ota-backend] [main] c.o.b.service.session.CampaignMainTest   : The following 1 profile is active: "test"
+2025-06-30T23:15:07.060+05:00  INFO 224980 --- [ota-backend] [main] c.o.b.service.session.CampaignMainTest   : Started CampaignMainTest in 1.548 seconds (process running for 2.976)
+2025-06-30T23:15:08.119+05:00  INFO 224980 --- [ota-backend] [main] c.o.b.service.session.impl.CampaignImpl  : start session id = 0
+2025-06-30T23:15:08.722+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.s.session.task.impl.StartTask      : start session 8801617438453
+2025-06-30T23:15:08.723+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : plolong to 5
+2025-06-30T23:15:08.833+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c00000016101
+2025-06-30T23:15:08.935+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c10000016101
+2025-06-30T23:15:09.036+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c20000016101
+2025-06-30T23:15:09.139+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c30000016101
+2025-06-30T23:15:09.243+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c40000016101
+2025-06-30T23:15:09.346+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c50000016101
+2025-06-30T23:15:09.449+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c60000016101
+2025-06-30T23:15:09.550+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c70000016101
+2025-06-30T23:15:09.654+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c80000016101
+2025-06-30T23:15:09.757+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003c90000016101
+2025-06-30T23:15:09.862+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003ca0000016101
+2025-06-30T23:15:09.965+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003cb0000016101
+2025-06-30T23:15:10.069+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003cc0000016101
+2025-06-30T23:15:10.172+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003cd0000016101
+2025-06-30T23:15:10.276+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003ce0000016101
+2025-06-30T23:15:10.379+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003cf0000016101
+2025-06-30T23:15:10.483+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d00000016101
+2025-06-30T23:15:10.586+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d10000016101
+2025-06-30T23:15:10.689+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d20000016101
+2025-06-30T23:15:10.792+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d30000016101
+2025-06-30T23:15:10.894+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d40000016101
+2025-06-30T23:15:10.998+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d50000016101
+2025-06-30T23:15:11.104+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d60000016101
+2025-06-30T23:15:11.209+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d70000016101
+2025-06-30T23:15:11.313+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=0 msisdn=8801617438453 data=027100000e0a00000000001003d80000016101
+2025-06-30T23:15:11.314+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : finish session 0 8801617438453 FINISHED_OK
+2025-06-30T23:15:11.317+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.s.session.task.impl.StartTask      : start session 8801617438453
+2025-06-30T23:15:11.317+05:00  INFO 224980 --- [ota-backend] [main] c.o.b.service.session.impl.CampaignImpl  : start session id = 1
+2025-06-30T23:15:11.318+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : plolong to 5
+2025-06-30T23:15:11.419+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c00000016101
+2025-06-30T23:15:11.521+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c10000016101
+2025-06-30T23:15:11.623+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c20000016101
+2025-06-30T23:15:11.725+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c30000016101
+2025-06-30T23:15:11.828+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c40000016101
+2025-06-30T23:15:11.932+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c50000016101
+2025-06-30T23:15:12.033+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c60000016101
+2025-06-30T23:15:12.136+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c70000016101
+2025-06-30T23:15:12.239+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c80000016101
+2025-06-30T23:15:12.342+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003c90000016101
+2025-06-30T23:15:12.445+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003ca0000016101
+2025-06-30T23:15:12.547+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003cb0000016101
+2025-06-30T23:15:12.650+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003cc0000016101
+2025-06-30T23:15:12.753+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003cd0000016101
+2025-06-30T23:15:12.856+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003ce0000016101
+2025-06-30T23:15:12.959+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003cf0000016101
+2025-06-30T23:15:13.061+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d00000016101
+2025-06-30T23:15:13.164+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d10000016101
+2025-06-30T23:15:13.266+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d20000016101
+2025-06-30T23:15:13.367+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d30000016101
+2025-06-30T23:15:13.468+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d40000016101
+2025-06-30T23:15:13.571+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d50000016101
+2025-06-30T23:15:13.672+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d60000016101
+2025-06-30T23:15:13.724+05:00  WARN 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : session not found for sessionId = 0
+2025-06-30T23:15:13.774+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d70000016101
+2025-06-30T23:15:13.875+05:00  INFO 224980 --- [ota-backend] [pool-4-thread-1] c.o.b.s.dispatcher.impl.DispatcherImpl   : data for session=1 msisdn=8801617438453 data=027100000e0a00000000001003d80000016101
+2025-06-30T23:15:13.877+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : finish session 1 8801617438453 FINISHED_OK
+2025-06-30T23:15:13.943+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.s.session.task.impl.StartTask      : start session 8801617438453
+2025-06-30T23:15:13.943+05:00  INFO 224980 --- [ota-backend] [main] c.o.b.service.session.impl.CampaignImpl  : start session id = 2
+2025-06-30T23:15:13.944+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : plolong to 5
+2025-06-30T23:15:13.945+05:00 ERROR 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : task error
+
+java.lang.IllegalArgumentException: CC not supported
+	at com.octomobi.backend.service.crypt.OtaUtils.formatError(OtaUtils.java:38) ~[classes/:na]
+	at com.octomobi.backend.service.crypt.OtaUtils.putSCP(OtaUtils.java:283) ~[classes/:na]
+	at com.octomobi.backend.service.crypt.SmsEncoderDecoder.cmdToSms(SmsEncoderDecoder.java:34) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.sendCommand(SessionTask.java:82) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.impl.StartTask.run(StartTask.java:28) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.runTask(SessionTask.java:104) ~[classes/:na]
+	at com.octomobi.backend.service.session.impl.SessionThreadPoolImpl.lambda$submit$1(SessionThreadPoolImpl.java:43) ~[classes/:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-06-30T23:15:13.950+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : finish session 2 8801617438453 FINISHED_ERR_UNKNOWN
+2025-06-30T23:15:14.071+05:00  INFO 224980 --- [ota-backend] [main] c.o.b.service.session.impl.CampaignImpl  : start session id = 3
+2025-06-30T23:15:14.071+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.s.session.task.impl.StartTask      : start session 8801617438453
+2025-06-30T23:15:14.073+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : plolong to 5
+2025-06-30T23:15:14.075+05:00 ERROR 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : task error
+
+java.lang.IllegalArgumentException: wrong request
+	at com.octomobi.backend.service.session.TestLoopBackSender.send(TestLoopBackSender.java:48) ~[test-classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.lambda$sendCommand$0(SessionTask.java:87) ~[classes/:na]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at com.octomobi.backend.service.session.task.SessionTask.sendCommand(SessionTask.java:87) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.impl.StartTask.run(StartTask.java:28) ~[classes/:na]
+	at com.octomobi.backend.service.session.task.SessionTask.runTask(SessionTask.java:104) ~[classes/:na]
+	at com.octomobi.backend.service.session.impl.SessionThreadPoolImpl.lambda$submit$1(SessionThreadPoolImpl.java:43) ~[classes/:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-06-30T23:15:14.077+05:00  INFO 224980 --- [ota-backend] [pool-9-thread-1] c.o.b.service.session.task.SessionTask   : finish session 3 8801617438453 FINISHED_ERR_UNKNOWN

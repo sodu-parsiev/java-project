@@ -1,0 +1,20 @@
+2025-06-09T22:05:24.185+05:00  INFO 6712 --- [ota-backend] [main] c.o.b.maincase.CampaignMainTest          : Starting CampaignMainTest using Java 17.0.13 with PID 6712 (started by knightbrd in /home/knightbrd/javacard/projects/marketing-backend)
+2025-06-09T22:05:24.194+05:00  INFO 6712 --- [ota-backend] [main] c.o.b.maincase.CampaignMainTest          : The following 1 profile is active: "utest"
+2025-06-09T22:05:24.904+05:00  INFO 6712 --- [ota-backend] [main] c.o.b.maincase.CampaignMainTest          : Started CampaignMainTest in 1.171 seconds (process running for 2.205)
+2025-06-09T22:05:25.729+05:00  INFO 6712 --- [ota-backend] [main] c.o.b.s.s.impl.MarketingCampaignImpl     : sending push for 8801617438453 to topic
+2025-06-09T22:05:25.755+05:00 ERROR 6712 --- [ota-backend] [pool-8-thread-1] c.o.b.service.session.task.CommonTask    : task error
+
+java.lang.IllegalArgumentException: wrong request 02700000230d000000000200000000000000000000006401000654455354210a060532353031320c vs 02700000350d0000000004000000000000000000000064010018003500340034003500350033003500340032003100300061060532353031320c
+	at com.octomobi.backendmarketing.maincase.TestLoopBackSmscSender.send(TestLoopBackSmscSender.java:64) ~[test-classes/:na]
+	at com.octomobi.backendmarketing.service.session.task.impl.SendTask.lambda$run$0(SendTask.java:38) ~[classes/:na]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at com.octomobi.backendmarketing.service.session.task.impl.SendTask.run(SendTask.java:37) ~[classes/:na]
+	at com.octomobi.backendmarketing.service.session.task.CommonTask.runTask(CommonTask.java:26) ~[classes/:na]
+	at com.octomobi.backendmarketing.service.session.impl.PushTaskPoolImpl.lambda$submit$1(PushTaskPoolImpl.java:42) ~[classes/:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+

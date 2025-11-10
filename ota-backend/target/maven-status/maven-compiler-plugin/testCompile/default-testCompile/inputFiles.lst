@@ -1,0 +1,5 @@
+/home/knightbrd/javacard/projects/ota-backend/src/test/java/com/octomobi/backend/OtaBackendApplicationTests.java
+/home/knightbrd/javacard/projects/ota-backend/src/test/java/com/octomobi/backend/service/session/Blobs.java
+/home/knightbrd/javacard/projects/ota-backend/src/test/java/com/octomobi/backend/service/session/CampaignMainTest.java
+/home/knightbrd/javacard/projects/ota-backend/src/test/java/com/octomobi/backend/service/session/Config.java
+/home/knightbrd/javacard/projects/ota-backend/src/test/java/com/octomobi/backend/service/session/TestLoopBackSender.java

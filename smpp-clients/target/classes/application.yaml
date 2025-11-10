@@ -1,0 +1,52 @@
+server:
+  port: 8091
+
+spring:
+  application:
+    name: SmppPoolMulti
+  datasource:
+    url: jdbc:mysql://localhost:3306/octomobi_smpppool_db?allowPublicKeyRetrieval=true&rewriteBatchedStatements=true&useSSL=false&serverTimezone=UTC
+    username: octosmppuser
+    password: octosmppuser
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+  rabbitmq:
+    host: 127.0.0.1
+    port: 5672
+    username: guest
+    password: guest
+    virtual-host: /
+    listener:
+      simple:
+        retry:
+          enabled: true
+          initial-interval: 1000
+          max-attempts: 5
+          multiplier: 2
+
+
+metrics:
+  enabled: true
+  prometheus:
+    endpoint: "/actuator/prometheus"
+
+logging:
+  file:
+    path: ./logs/
+  level:
+    org.flywaydb: DEBUG # logging flyway
+    root: INFO
+    org.springframework.jdbc.core: DEBUG  # logging SQL-queries from JDBC
+    org.hibernate.SQL: DEBUG  # logging SQL-queries from Hibernate
+    org.hibernate.type.descriptor.sql: TRACE  # logging queries params

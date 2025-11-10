@@ -1,0 +1,39 @@
+app:
+  internalBufferSize: 2048
+  sessionPoolThreadCount: 8
+  sessionTtlSec: 90
+  db:
+    maximum-pool-size: 100
+    minimum-idle: 10
+    idle-timeout: 60000
+    max-lifetime: 600000
+    connection-timeout: 50000
+    leak-detection-threshold: 50000
+
+server:
+  port: 8095
+
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: admin
+    password: admin
+    virtual-host: vhost
+  datasource:
+    url: jdbc:mysql://localhost:3306/octomobi_marketing_db?allowPublicKeyRetrieval=true&rewriteBatchedStatements=true&useSSL=false
+    username: admin
+    password: admin
+logging:
+  file:
+    path: ./logs/
+  level:
+    org.flywaydb: DEBUG # logging flyway
+    root: INFO
+    org.springframework.jdbc.core: DEBUG  # logging SQL-queries from JDBC
+    org.hibernate.SQL: DEBUG  # logging SQL-queries from Hibernate
+    org.hibernate.type.descriptor.sql: TRACE  # logging queries params
